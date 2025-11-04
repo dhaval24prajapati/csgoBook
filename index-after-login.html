@@ -1,0 +1,673 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.css">
+<link rel="stylesheet" href="css/animate.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>
+		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item active home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="chatbar">
+			<div class="chatbar_title">
+				<div class="user_status">
+					<span class="mtrlicuser"></span> 
+					<span class="user_status_note"></span>					
+				</div>
+				<div class="total_users">
+					<span class="active_user">180</span>/<span class="ttl_user">1220</span>
+				</div>
+			</div>
+
+			<div class="charbar_message_list">
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="chatbar_message_box">
+				<input type="text" class="form-control" placeholder="write your message ...">
+				<button class="btn btn-send"><span class="mtrlicsend"></span></button>
+			</div>
+		</div>
+
+		<div class="content-wrapper">
+			<div class="container-fluid">
+				<div class="main_part grad_bg">
+					<div class="row">
+						<div class="col-lg-12 mb-4">
+							<div class="slider">
+								<div class="owl-carousel owl-theme">
+					                <div class="item">
+					                	<a href="match-betting.html">
+						                    <img src="img/match_betting.png">
+						                    <div class="cover">
+						                        <div class="container">
+						                            <div class="header-content">
+						                                <h1>Match betting</h1>
+						                            </div>
+						                        </div>
+						                     </div>
+						                 </a>
+					                </div>                    
+					                <!-- <div class="item">
+					                     <img src="img/match_betting.png">
+					                     <div class="cover">
+					                         <div class="container">
+					                             <div class="header-content">
+					                                 <h1>Match betting</h1>
+					                             </div>
+					                         </div>
+					                      </div>
+					                 </div>  --> 
+					            </div>
+					        </div>
+
+							<div class="p-relaive" style="display: none;">
+								<div class="match_betting">
+									<img src="img/match_betting.png">
+									<div class="game_ttl match_bet_ttl">match betting</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="games_list">
+						<div class="games_part mb-3">
+							<div class="p-relaive">
+								<a href="crash-game.html">
+									<img src="img/crash_game.png" class="img-fluid">
+									<div class="game_ttl">crash</div>
+									<a href="crash-game.html" class="btn btn-play">Play</a>
+								</a>
+							</div>
+						</div>
+						<div class="games_part mb-3">
+							<div class="p-relaive">
+								<a href="jackpot.html">
+									<img src="img/jackpot_wheel.png" class="img-fluid">
+									<div class="game_ttl">jackpot</div>
+									<a href="jackpot.html" class="btn btn-play">Play</a>
+								</a>
+							</div>
+						</div>
+						<div class="games_part mb-3">
+							<div class="p-relaive">
+								<a href="coinflip.html">
+									<img src="img/coinflip.png" class="img-fluid">
+									<div class="game_ttl">coinflip</div>
+									<a href="coinflip.html" class="btn btn-play">Play</a>
+								</a>
+							</div>
+						</div>
+						<div class="games_part mb-3">
+							<div class="p-relaive">
+								<a href="javascript:void(0);">
+									<img src="img/roulette_game.png" class="img-fluid">
+									<div class="game_ttl">roulette</div>
+									<div class="coming_soon">Coming soon</div>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="row mt-2">
+						<div class="col-lg-12">
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Login Modal Start -->
+	<div class="modal fade modal-bg" id="login" tabindex="-1" role="dialog" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+	  <div class="modal-dialog" role="document">
+	    <div class="modal-content">	    	
+	      <div class="modal-body">
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span class="mtrlicclose"></span>
+	        </button>
+
+			<div class="login_signup_modal login_box">
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="text-center">
+		        			<div class="modal-logo">
+		        				<a href="javascript:void(0);">
+		        					<img src="img/logo.png">
+		        				</a>
+		        			</div>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="email" class="form-control" placeholder="Email address">
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="password" class="form-control" placeholder="Password">
+		        			<a href="javascript:void(0);" class="view_password"><span class="mtrliceye"></span></a>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row mb-3">
+		        	<div class="col-lg-12 text-right">
+		        		<div class="form-group">
+		        			<a href="javascript:void(0);" class="modal_link forgot_pass_link">forgot password ?</a>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-8 col-md-8 col-sm-9 mr-auto ml-auto">
+		        		<div class="form-group">
+			        		<button type="button" class="btn btn-orange-yellow btn-block">login</button>
+			        	</div>
+		        	</div>
+		        </div>
+		        <div class="row mb-3">
+		        	<div class="col-lg-8 col-md-8 col-sm-9 mr-auto ml-auto">
+		        		<div class="form-group">
+			        		<button type="button" class="btn btn-steam btn-block"><span class="mtrlicsteam"></span>login throgh steam</button>
+			        	</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12 text-center">
+		        			<a href="javascript:void(0);" class="modal_link" data-dismiss="modal" data-toggle="modal" data-target="#signup">Create an account</a>
+		        	</div>
+		        </div>
+		    </div>
+
+		    <div class="login_signup_modal forgot_pass">
+		    	<div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="text-center">
+		        			<div class="modal_ttile">Forgot Password</div>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="text-center">
+		        			<p class="mb-4">Enter your email address here and we will send you link to your registered email address to reset your password</p>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="email" class="form-control" placeholder="Email address">
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row mb-3">
+		        	<div class="col-lg-12 text-right">
+		        		<div class="form-group">
+		        			<a href="javascript:void(0);" class="modal_link">resend link</a>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-8 col-md-8 col-sm-9 mr-auto ml-auto">
+		        		<div class="form-group">
+			        		<button type="button" class="btn btn-orange-yellow btn-block">reset password</button>
+			        	</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12 text-center">
+		        			<a href="javascript:void(0);" class="modal_link back_to_login">back to login</a>
+		        	</div>
+		        </div>
+		    </div>
+
+	      </div>
+	    </div>
+	  </div>
+	</div>
+	<!-- Login Modal End -->
+
+	<!-- Signup Modal Start -->
+	<div class="modal fade modal-bg" id="signup" tabindex="-1" role="dialog" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+	  <div class="modal-dialog" role="document">
+	    <div class="modal-content">	    	
+	      <div class="modal-body">
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span class="mtrlicclose"></span>
+	        </button>
+
+			<div class="login_signup_modal signup_box">
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="text-center">
+		        			<div class="modal-logo">
+		        				<a href="javascript:void(0);">
+		        					<img src="img/logo.png">
+		        				</a>
+		        			</div>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-6 col-md-6 m-pr-7">
+		        		<div class="form-group">
+		        			<input type="text" class="form-control" placeholder="First Name">
+		        		</div>
+		        	</div>
+		        	<div class="col-lg-6 col-md-6 m-pl-7">
+		        		<div class="form-group">
+		        			<input type="text" class="form-control" placeholder="Last Name">
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="email" class="form-control" placeholder="Email address">
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="password" class="form-control" placeholder="Password">
+		        			<a href="javascript:void(0);" class="view_password"><span class="mtrliceye"></span></a>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<input type="password" class="form-control" placeholder="Confirm Password">
+		        			<a href="javascript:void(0);" class="view_password"><span class="mtrliceye"></span></a>
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row mb-3">
+		        	<div class="col-lg-12">
+		        		<div class="form-group">
+		        			<div class="checkbox checkbox-warning checkbox-circle">
+		                        <input id="checkbox5" type="checkbox" class="styled" checked>
+		                        <label for="checkbox5">
+		                            By signing up, I accept the <a href="javascript:void(0);" class="modal_link">terms and conditions</a>
+		                        </label>
+		                    </div>
+
+		        			 
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row mb-3">
+		        	<div class="col-lg-8 col-md-8 col-sm-9 mr-auto ml-auto">
+		        		<div class="form-group">
+			        		<button type="button" class="btn btn-orange-yellow btn-block">Signup</button>
+			        	</div>
+		        	</div>
+		        </div>
+		        <div class="row">
+		        	<div class="col-lg-12 text-center">
+		        		<p>Already have an account? <a href="javascript:void(0);" class="modal_link" data-dismiss="modal" data-toggle="modal" data-target="#login">Login</a></p>
+		        	</div>
+		        </div>
+		    </div>
+	      </div>
+	    </div>
+	  </div>
+	</div>
+	<!-- Signup Modal End -->
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/owl.carousel.js"></script>
+
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".chatbar_title").height();
+		var chatmessagebox = $(".chatbar_message_box").innerHeight();
+		var footerheight = $("footer").innerHeight();	
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + footerheight + 84);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 850) {			
+				var totalVal = parseInt(headerheight + footerheight + 80);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + footerheight + 56);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + footerheight + 33);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + footerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		
+	}
+	$(".chat_toggle").click(function(){
+		if (WindowWidth < 991) {
+			if ($('.chatbar').is(':hidden')) {                   
+		       $('.chatbar').show('slide',{direction:'left'},200);
+		      } else {       
+		       $('.chatbar').hide('slide',{direction:'left'},200);
+		     }
+			}else{
+			$('.chatbar').show('slide',{direction:'left'},200);
+			}		  
+	});
+</script>
+<script>
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.back_to_login').click(function(){
+    	$('.forgot_pass').hide();
+    	$('.login_box').show();
+    });
+</script>
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass( "show" )
+
+		});       
+	});
+</script>
+<script>
+	$('.owl-carousel').owlCarousel({
+	    loop:true,
+	    margin:10,
+	    dots:true,
+	    nav:false,
+	    mouseDrag:false,
+	    autoplay:true,
+	    animateOut: 'slideOutUp',
+	    responsive:{
+	        0:{
+	            items:1
+	        },
+	        600:{
+	            items:1
+	        },
+	        1000:{
+	            items:1
+	        }
+	    }
+	});
+</script>
+
+</body>
+</html>

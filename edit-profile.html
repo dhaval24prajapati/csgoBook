@@ -1,0 +1,312 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Edit Profile</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle d-none"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="container-fluid">
+			<div class="main_part grad_bg">					
+				<div class="row mt-2 pb-3">
+					<div class="col-lg-5 col-md-7 col-sm-8 mr-auto ml-auto">
+						<div class="edit_profile_box">
+							<div class="profile_box">
+								<a href="javascript:void(0);" class="edit_profile_icon" id="btnfile">
+									<span class="mtrlicedit"></span>
+								</a>
+								<div class="file_upload_profile"><input type="file" id="uplodfile" /></div>
+								<div class="profile_image_box">
+									<img src="img/edit_profile_image.png">
+								</div>
+								<div class="profile_user_name">
+									<a href="javascript:void(0);">Aidan Lester</a>
+								</div>
+							</div>
+
+							<div class="profile_form">
+								<div class="row">
+									<div class="col-lg-6 col-md-6 m-pr-7">
+										<div class="form-group">
+											<input type="text" class="form-control" value="Aidan">
+										</div>
+									</div>
+									<div class="col-lg-6 col-md-6 m-pl-7">
+										<div class="form-group">
+											<input type="text" class="form-control" value="Lester">
+										</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-lg-12">
+										<div class="form-group">
+											<input type="email" class="form-control" value="aidanlester1629@gmail.com">
+										</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-lg-6 col-md-6 m-pr-7">
+										<div class="form-group">
+											<input type="text" class="form-control" value="BTC address">
+										</div>
+									</div>
+									<div class="col-lg-6 col-md-6 m-pl-7">
+										<div class="form-group">
+											<input type="text" class="form-control" value="ETH address">
+										</div>
+									</div>
+								</div>
+							</div>
+							
+							<div class="divider"></div>
+
+							<div class="profile_form">
+								<div class="row">
+									<div class="col-lg-12">
+										<div class="change_pass_ttl">Change password</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-lg-12">
+										<div class="form-group">
+											<input type="password" class="form-control" placeholder="Enter current password">
+										</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-lg-12">
+										<div class="form-group">
+											<input type="password" class="form-control" placeholder="Enter new password">
+										</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-lg-12">
+										<div class="form-group">
+											<input type="password" class="form-control" placeholder="Confirm new password">
+										</div>
+									</div>
+								</div>
+								<div class="row mt-2">
+									<div class="col-lg-5 mr-auto ml-auto">
+										<button type="button" class="btn btn-orange-yellow btn-block">Save Changes</button>
+									</div>
+								</div>
+
+							</div>
+
+						</div>
+					</div>
+				</div>		
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".chatbar_title").height();
+		var chatmessagebox = $(".chatbar_message_box").innerHeight();
+		var footerheight = $("footer").innerHeight();	
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + footerheight + 84);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 850) {			
+				var totalVal = parseInt(headerheight + footerheight + 80);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + footerheight + 56);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + footerheight + 33);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + footerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		
+	}
+	$(".chat_toggle").click(function(){
+		if (WindowWidth < 991) {
+			if ($('.chatbar').is(':hidden')) {                   
+		       $('.chatbar').show('slide',{direction:'left'},200);
+		      } else {       
+		       $('.chatbar').hide('slide',{direction:'left'},200);
+		     }
+			}else{
+			$('.chatbar').show('slide',{direction:'left'},200);
+			}		  
+	});
+</script>
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass( "show" );
+		});       
+	});
+</script>
+
+<!-- <script>
+	$("#btnfile").click(function () {
+	    $("#uplodfile").click();
+	});
+
+	$("#uplodfile").change(function () {
+	    var file=$(this).val().replace(/C:\\fakepath\\/ig,'');
+	    
+	    $("#fname").text(file);
+	});
+</script> -->
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Deposit</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/dataTables.bootstrap4.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle d-none"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li class="active"><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="container-fluid">
+			<div class="main_part">					
+				
+					
+				<div class="dep_with_histry mb-4">
+				    <div class="wrap">
+				        <input type="radio" id="on" name="radio">
+				        <label for="on">Deposit</label>
+
+				        <input type="radio" id="off" name="radio">
+				        <label for="off">Deposit history</label>
+
+				        <div class="bar"></div>
+				    </div>
+				</div>
+
+				<div class="row mb-5 deposit_box">
+					<div class="col-lg-5 mr-auto ml-auto">
+						<div class="dep_with_box">
+							<div class="form-group">
+								<input type="text" class="form-control" placeholder="Enter deposit amount">
+							</div>
+
+							<div class="row mt-4 mb-6">
+								<div class="col-lg-5 mr-auto ml-auto">
+									<button type="text" class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#deposit">Deposit</button>
+								</div>
+							</div>
+
+							<div class="dep_wihdr_money_ara">
+								<div class="row">
+									<div class="col-lg-6 col-md-6 col-sm-6 m-pr-7 mb-3">
+										<div class="dep_wihdr_money">
+											<input type="radio" name="emotion" id="btc" class="input-hidden">
+											<label for="btc">
+												<div class="btn amount_opt btn-block"><span class="mtrlicbitcoin"></span>BTC</div>
+											</label>
+										</div>
+									</div>
+									<div class="col-lg-6 col-md-6 col-sm-6 m-pl-7 mb-3">
+										<div class="dep_wihdr_money">
+											<input type="radio" name="emotion" id="eth" class="input-hidden">
+											<label for="eth">
+												<div class="btn amount_opt btn-block"><span class="mtrlicethereum"></span>ETH</div>
+											</label>
+										</div>
+									</div>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="row mb-4 deposit_histry hide_tab">
+					<div class="col-lg-12">
+						<div class="table-responsive">
+							<table id="deposit_table" class="table table-striped data_histry" style="width:100%">
+						        <thead>
+						            <tr>
+						                <th>Sr no.</th>
+						                <th>Transaction ID</th>
+						                <th>Coin</th>
+						                <th>Price</th>
+						                <th>Currency type</th>
+						                <th>Status</th>
+						                <th>Date</th>
+						            </tr>
+						        </thead>
+						        <tbody>					            
+						            <tr>
+						                <td>1</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>BTC</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>2</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>ETH</td>
+						                <td>Fail</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>3</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>BTC</td>
+						                <td>Fail</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>4</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>ETH</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>5</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>BTC</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>6</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>ETH</td>
+						                <td>Fail</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>7</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>BTC</td>
+						                <td>Fail</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>8</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>ETH</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>9</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>ETH</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>
+						            <tr>
+						                <td>10</td>
+						                <td>CPDG40NVG120010384FUI</td>
+						                <td>4.99999888</td>
+						                <td>6.82431463</td>
+						                <td>BTC</td>
+						                <td>Sucess</td>
+						                <td>8/4/2020</td>
+						            </tr>					            
+						        </tbody>
+						    </table>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Deposit Modal Start -->
+	<div class="modal fade modal-bg" id="deposit" tabindex="-1" role="dialog" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+	  <div class="modal-dialog modal-dialog-centered" role="document">
+	    <div class="modal-content bg-blue">	    	
+	      <div class="modal-body">
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span class="mtrlicclose"></span>
+	        </button>
+
+			<div class="deposit_modal">
+		        <div class="row mt-4">
+		        	<div class="col-lg-6 col-md-6 col-sm-6 mr-auto ml-auto">
+		        		<div class="deposit_qr">
+		        			<img src="img/qr-code.jpg">
+		        		</div>
+		        	</div>
+		        </div>
+		        <div class="row mt-5">
+		        	<div class="col-lg-10 text-center mr-auto ml-auto">
+		        		<p>Your BTC deposit address is <br> SFKIENBAF57622SAWKIVFV3254833.za</p>
+		        	</div>
+		        </div>      
+		    </div>
+	      </div>
+	    </div>
+	  </div>
+	</div>
+	<!-- Deposit Modal End -->
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.dataTables.min.js"></script>
+<script src="js/dataTables.bootstrap4.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+
+
+<script>
+	$(document).ready(function(){
+
+    $(".navbar-toggler").click(function(e) {
+  	e.preventDefault();
+  		$('.chatbar').hide('slide',{direction:'left'},200);
+	});   
+
+	$(".chat_toggle").click(function(e) {
+  	e.preventDefault();
+  		$(".navbar-collapse").removeClass( "show" )
+
+	});       
+});
+</script>
+<script>
+	let off = document.getElementById("off");
+	let on = document.getElementById("on");
+	let hide_tab = document.getElementById("hide_tab");
+	let radio = document.querySelector(".dep_with_histry");
+	let manual_tab = document.querySelector(".deposit_box");
+	let auto_tab = document.querySelector(".deposit_histry");
+
+	off.addEventListener("click", () => {
+		radio.classList.add("off");
+		manual_tab.classList.add("hide_tab");
+		auto_tab.classList.remove("hide_tab");
+	});
+
+	on.addEventListener("click", () => {
+		radio.classList.remove("off");
+		manual_tab.classList.remove("hide_tab");
+		auto_tab.classList.add("hide_tab");
+	});
+
+
+	let switcher = document.querySelector(".switcher");
+	let switcherLabel = document.querySelector(".switcher label");
+	let switcherLeft = document.querySelector(".switcher .left");
+	let switcherRight = document.querySelector(".switcher .right");
+	let zindex = 2;
+	let t = true;
+</script>
+<script>
+	$(document).ready(function() {
+	    $('#deposit_table').DataTable({
+	    	"info": false,
+	    	"language" : { 
+	    		"search": '', 
+	    		"searchPlaceholder": "Search" 
+	    	},
+	    	"oLanguage": {
+		      "sLengthMenu": "Show _MENU_ ",
+		},
+		"dom" : "<'row'<'custom_d'<'custom_length_num'f><'custom_length'l>>>" + "<'row'<'col-sm-12'tr>>",
+	    });
+	});
+</script>
+</body>
+</html>

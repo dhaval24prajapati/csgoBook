@@ -1,0 +1,591 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Game History</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/dataTables.bootstrap4.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle d-none"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="container-fluid">
+			<div class="main_part">	
+
+				<div class="row mb-4">
+					<div class="col-lg-12 text-center">
+						<div class="coinflip_bet_game_ttl">bet history</div>
+					</div>
+				</div>
+
+				<div class="row mb-4">
+					<div class="col-lg-7 mr-auto ml-auto text-center">
+						<div class="row game_history">
+							<div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 col-6 mb-2 crash_padd">
+								<div class="game_tab_btns">
+									<input type="radio" name="emotion" id="crash_game" class="input-hidden" checked="">
+									<label for="crash_game">
+										<div class="btn game_tab_btn btn-block">
+											<span class="mtrliccrash"></span>crash
+										</div>
+									</label>
+								</div>
+							</div>
+							<div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 col-6 mb-2 jack_padd">
+								<div class="game_tab_btns">
+									<input type="radio" name="emotion" id="jackpot_wheel" class="input-hidden">
+									<label for="jackpot_wheel">
+										<div class="btn game_tab_btn btn-block">
+											<span class="mtrlicjackpot"></span>jackpot wheel
+										</div>
+									</label>
+								</div>
+							</div>
+							<div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 col-6 mb-2 match_bet">
+								<div class="game_tab_btns">
+									<input type="radio" name="emotion" id="match_bet" class="input-hidden">
+									<label for="match_bet">
+										<div class="btn game_tab_btn btn-block">
+											<span class="mtrlicmatch-betting"></span>match betting
+										</div>
+									</label>
+								</div>
+							</div>
+							<div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 col-6 coinfip_padd">
+								<div class="game_tab_btns">
+									<input type="radio" name="emotion" id="coinflip" class="input-hidden">
+									<label for="coinflip">
+										<div class="btn game_tab_btn btn-block">
+											<span class="mtrliccoinflip"></span>coinflip
+										</div>
+									</label>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="crash_game_history">
+					<div class="row mb-4 deposit_histry">
+						<div class="col-lg-12">
+							<div class="table-responsive">
+								<table id="crash_histry" class="table table-striped data_histry" style="width:100%">
+							        <thead>
+							            <tr>
+							                <th>Sr no.</th>
+							                <th>Game number</th>
+							                <th>Bet amount</th>
+							                <th>Profit</th>
+							                <th>Status</th>
+							                <th>Date and Time</th>
+							            </tr>
+							        </thead>
+							        <tbody>					            
+							            <tr>
+							                <td>1</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>2</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>3</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>4</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>5</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>6</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>7</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>						            					            
+							        </tbody>
+							    </table>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="jackpout_wheel_game_history"> 
+					<div class="row mb-4 deposit_histry">
+						<div class="col-lg-12">
+							<div class="table-responsive">
+								<table id="jackpot_wheel_histry" class="table table-striped data_histry" style="width:100%">
+							        <thead>
+							            <tr>
+							                <th>Sr no.</th>
+							                <th>Game number</th>
+							                <th>Bet amount</th>
+							                <th>Profit</th>
+							                <th>Status</th>
+							                <th>Date and Time</th>
+							            </tr>
+							        </thead>
+							        <tbody>					            
+							            <tr>
+							                <td>1</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>2</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>3</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>4</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>5</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>6</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>7</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>						            					            
+							        </tbody>
+							    </table>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="match_bet_game_history"> 
+					<div class="row mb-4 deposit_histry">
+						<div class="col-lg-12">
+							<div class="table-responsive">
+								<table id="match_bet_histry" class="table table-striped data_histry" style="width:100%">
+							        <thead>
+							            <tr>
+							                <th>Sr no.</th>
+							                <th>Game number</th>
+							                <th>Bet amount</th>
+							                <th>Profit</th>
+							                <th>Status</th>
+							                <th>Date and Time</th>
+							            </tr>
+							        </thead>
+							        <tbody>					            
+							            <tr>
+							                <td>1</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>2</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>3</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>4</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>5</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>6</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>7</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>						            					            
+							        </tbody>
+							    </table>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="coinflip_game_history"> 
+					<div class="row mb-4 deposit_histry">
+						<div class="col-lg-12">
+							<div class="table-responsive">
+								<table id="coin_flip_histry" class="table table-striped data_histry" style="width:100%">
+							        <thead>
+							            <tr>
+							                <th>Sr no.</th>
+							                <th>Game number</th>
+							                <th>Bet amount</th>
+							                <th>Profit</th>
+							                <th>Status</th>
+							                <th>Date and Time</th>
+							            </tr>
+							        </thead>
+							        <tbody>					            
+							            <tr>
+							                <td>1</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>2</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>3</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>4</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>5</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>6</td>
+							                <td>83165131688542</td>
+							                <td>0.5</td>
+							                <td>0.5</td>
+							                <td>Profit</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>
+							            <tr>
+							                <td>7</td>
+							                <td>346654963863</td>
+							                <td>2.51</td>
+							                <td>-0.5</td>
+							                <td>Loss</td>
+							                <td>8/4/2020  |  10:43</td>
+							            </tr>						            					            
+							        </tbody>
+							    </table>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.dataTables.min.js"></script>
+<script src="js/dataTables.bootstrap4.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+
+
+<script>
+	$(document).ready(function(){
+
+    $(".navbar-toggler").click(function(e) {
+  	e.preventDefault();
+  		$('.chatbar').hide('slide',{direction:'left'},200);
+	});   
+
+	$(".chat_toggle").click(function(e) {
+  	e.preventDefault();
+  		$(".navbar-collapse").removeClass( "show" )
+
+	});       
+});
+</script>
+
+<script>
+	$(document).ready(function() {
+		$('#crash_histry').DataTable({
+	    	"info": false,
+	    	"language" : { 
+	    		"search": '', 
+	    		"searchPlaceholder": "Search" 
+	    	},
+	    	"oLanguage": {
+		      "sLengthMenu": "Show _MENU_ ",
+		},
+		"dom" : "<'row'<'custom_d'<'custom_length_num'f><'custom_length'l>>>" + "<'row'<'col-sm-12'tr>>",
+	    });
+
+	    $('#jackpot_wheel_histry').DataTable({
+	    	"info": false,
+	    	"language" : { 
+	    		"search": '', 
+	    		"searchPlaceholder": "Search" 
+	    	},
+	    	"oLanguage": {
+		      "sLengthMenu": "Show _MENU_ ",
+		},
+		"dom" : "<'row'<'custom_d'<'custom_length_num'f><'custom_length'l>>>" + "<'row'<'col-sm-12'tr>>",
+	    });
+
+	     $('#match_bet_histry').DataTable({
+	    	"info": false,
+	    	"language" : { 
+	    		"search": '', 
+	    		"searchPlaceholder": "Search" 
+	    	},
+	    	"oLanguage": {
+		      "sLengthMenu": "Show _MENU_ ",
+		},
+		"dom" : "<'row'<'custom_d'<'custom_length_num'f><'custom_length'l>>>" + "<'row'<'col-sm-12'tr>>",
+	    });
+
+	    $('#coin_flip_histry').DataTable({
+	    	"info": false,
+	    	"language" : { 
+	    		"search": '', 
+	    		"searchPlaceholder": "Search" 
+	    	},
+	    	"oLanguage": {
+		      "sLengthMenu": "Show _MENU_ ",
+		},
+		"dom" : "<'row'<'custom_d'<'custom_length_num'f><'custom_length'l>>>" + "<'row'<'col-sm-12'tr>>",
+	    });
+
+	     $(function() {
+		   $("input[name='emotion']").click(function() {
+		     if ($("#crash_game").is(":checked")) {
+		       $(".crash_game_history").show();
+
+		       $(".jackpout_wheel_game_history").hide();
+		       $(".match_bet_game_history").hide();
+		       $(".coinflip_game_history").hide();
+
+		     } else if ($("#jackpot_wheel").is(":checked")) {
+		       $(".jackpout_wheel_game_history").show();
+		       
+		       $(".crash_game_history").hide();
+		       $(".match_bet_game_history").hide();
+		       $(".coinflip_game_history").hide();
+		       
+		     }
+		     else if ($("#match_bet").is(":checked")) {
+		       $(".match_bet_game_history").show();
+
+		       $(".crash_game_history").hide();
+		       $(".jackpout_wheel_game_history").hide();
+		       $(".coinflip_game_history").hide();
+		     }
+		     else if ($("#coinflip").is(":checked")) {
+		       $(".coinflip_game_history").show();
+
+		       $(".crash_game_history").hide();
+		       $(".jackpout_wheel_game_history").hide();
+		       $(".match_bet_game_history").hide();
+		     }
+		     else{
+		     }
+		   });
+		 });
+	});
+</script>
+</body>
+</html>

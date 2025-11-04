@@ -1,0 +1,923 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Crash Game</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item active crash_link">
+		          <a class="nav-link" href="#"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="#"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="#"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="#"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="javascript:void(0);">Deposit</a></li>
+		      		<li><a class="nav-link" href="javascript:void(0);">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="javascript:void(0);" class="dropdown-item">Profile</a>
+						  	<a href="javascript:void(0);" class="dropdown-item">Bet history</a>
+						  	<a href="javascript:void(0);" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="chatbar">
+			<div class="chatbar_title">
+				<div class="user_status">
+					<span class="mtrlicuser"></span> 
+					<span class="user_status_note"></span>					
+				</div>
+				<div class="total_users">
+					<span class="active_user">180</span>/<span class="ttl_user">1220</span>
+				</div>
+			</div>
+
+			<div class="charbar_message_list">
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="chatbar_message_box">
+				<input type="text" class="form-control" placeholder="write your message ...">
+				<button class="btn btn-send"><span class="mtrlicsend"></span></button>
+			</div>
+		</div>
+
+		<div class="content-wrapper">
+			<div class="container-fluid">
+				<div class="main_part grad_bg">					
+					<div class="row">
+						<div class="col-lg-8 col-md-8 col-sm-12">
+							<div class="row">
+								<div class="col-lg-12">
+									<div class="main-chart-block">
+				                        <div class="chart-bar chart-bar-setting" id="container"></div>
+				                        <div class="busted d-none">Busted <br>
+				                            @ 13.01x &#247;</div>
+				                        <div class="x-value d-none">15.50x</div>
+				                        <div class="next-round d-none">Next Round in 10.5</div>
+				                    </div>
+				                </div>
+							</div>
+							<div class="row mb-3">
+								<div class="col-lg-12">
+									<div class="game_last_win_history">
+										<div class="win_histry_ttl">History <span>-</span></div>
+										<div class="win_last_history">
+											<ul>
+												<li>1.60x</li>
+												<li>7.24x</li>
+												<li>6.47x</li>
+												<li>3.6x</li>
+												<li>4.9x</li>
+												<li>6.34x</li>
+												<li>6.08x</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="row">
+								<div class="col-lg-12">
+									<div class="crash_game_box">
+										<div class="row mb-3">
+											<div class="col-lg-12">
+												<div class="bord-bottom-blue">
+													<div class="row">
+														<div class="col-lg-8 col-md-6 col-sm-6 custom_tab_widht">
+															<div class="place_bet_ttl">Place bet</div>
+														</div>
+														<div class="col-lg-4 col-md-6 col-sm-6 custom_tab_widht">
+															<div class="radio_btn">
+															    <div class="wrap">
+															        <input type="radio" id="on" name="radio">
+															        <label for="on">Manual</label>
+
+															        <input type="radio" id="off" name="radio">
+															        <label for="off">Auto</label>
+
+															        <div class="bar"></div>
+															    </div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>											
+										</div>
+										<div class="manual_tab tabs_select">
+											<div class="row m-btm-res-5">
+												<div class="col-lg-6 col-md-6 m-pr-7">
+													<div class="form-group">
+														<label>Bet amount</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+												<div class="col-lg-6 col-md-6 m-pl-7">
+													<div class="form-group">
+														<label>Auto stop</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="row m-btm-res-7">
+												<div class="col-lg-4 mr-auto ml-auto">
+													<button type="button" class="btn btn-orange-yellow btn-block">Place Bet</button>
+												</div>
+											</div>
+											<div class="row m-btm-res-5">
+												<div class="col-lg-10 mr-auto ml-auto">
+													<div class="row">
+														<div class="col-lg-3 col-md-3 col-sm-3 col-6 mob-mb-2 manual_btn_right">
+															<button type="button" class="btn btn-orange-yellow btn-block">x2</button>
+														</div>
+														<div class="col-lg-3 col-md-3 col-sm-3 col-6 mob-mb-2 manual_btn_left">
+															<button type="button" class="btn btn-orange-yellow btn-block">Min</button>
+														</div>
+														<div class="col-lg-3 col-md-3 col-sm-3 col-6 mob-mb-2 manual_btn_right">
+															<button type="button" class="btn btn-orange-yellow btn-block">Max</button>
+														</div>
+														<div class="col-lg-3 col-md-3 col-sm-3 col-6 mob-mb-2 manual_btn_left">
+															<button type="button" class="btn btn-orange-yellow btn-block">Clear</button>
+														</div>
+													</div>
+												</div>
+											</div>	
+										</div>	
+										<div class="auto_tab tabs_select hide_tab">
+											<div class="row">
+												<div class="col-lg-6 col-md-6 m-pr-7">
+													<div class="form-group">
+														<label>Bet amount</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+												<div class="col-lg-6 col-md-6 m-pl-7">
+													<div class="form-group">
+														<label>Auto stop</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-6 col-md-6 m-pr-7">
+													<div class="form-group">
+														<label>Max bet value</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+												<div class="col-lg-6 col-md-6 m-pl-7">
+													<div class="form-group">
+														<label>Auto stop at value</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-6 col-md-6 m-pr-7">
+													<div class="form-group">
+														<label>On win</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+												<div class="col-lg-6 col-md-6 m-pl-7">
+													<div class="form-group">
+														<label>On lose</label>
+														<div class="count-input">
+															<input type="text" class="form-control">
+															<a href="javascript:void(0);" class="incr-btn">
+																<img src="img/plus_sign.png">
+															</a>
+															<a href="javascript:void(0);" class="decrese-btn">
+																<img src="img/minus_sign.png">
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="row mt-3 mb-2">
+												<div class="col-lg-4 mr-auto ml-auto">
+													<button type="button" class="btn btn-orange-yellow btn-block">Place Bet</button>
+												</div>
+											</div>
+										</div>							
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-4 col-sm-12">
+							<div class="table-responsive bet-history">
+								<div class="fixed_table_th">
+									<table class="table text-center">
+										<thead>
+											<th>Username</th>
+											<th>Bet</th>
+											<th>X</th>
+											<th>Profit</th>
+										</thead>
+									</table>
+								</div>
+								<div class="fixed_table">
+									<table class="table text-center">
+										<tbody>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>513</td>
+												<td>2.03x</td>
+												<td>+55</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>
+											<tr>
+												<td>Jose</td>
+												<td>215</td>
+												<td>-</td>
+												<td>-</td>
+											</tr>
+											<tr>
+												<td>Nicholas</td>
+												<td>5192</td>
+												<td>1.29x</td>
+												<td>+115</td>
+											</tr>
+											<tr>
+												<td>Richard</td>
+												<td>419</td>
+												<td>2.03x</td>
+												<td>+78</td>
+											</tr>									
+										</tbody>
+									</table>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row mt-4">
+						<div class="col-lg-12">
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="javascript:void(0);">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+<script src="http://code.jquery.com/ui/1.10.2/jquery-ui.js"></script>
+
+<script src="js/highcharts.js"></script>
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".chatbar_title").height();
+		var chatmessagebox = $(".chatbar_message_box").innerHeight();
+		var footerheight = $("footer").innerHeight();	
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + footerheight + 84);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 850) {			
+				var totalVal = parseInt(headerheight + footerheight + 80);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + footerheight + 56);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + footerheight + 33);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + footerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}	
+
+		if ($(window).width() < 767) {
+			$('.fixed_table').css({'height':'300px', 'overflow': 'auto'}); 
+		}
+		else {
+		  $('.fixed_table').css('height', 'auto')
+		}	
+	}
+	$(".chat_toggle").click(function(){
+		if (WindowWidth < 991) {
+			if ($('.chatbar').is(':hidden')) {                   
+		       $('.chatbar').show('slide',{direction:'left'},200);
+		      } else {       
+		       $('.chatbar').hide('slide',{direction:'left'},200);
+		     }
+			}else{
+			$('.chatbar').show('slide',{direction:'left'},200);
+			}		  
+	});
+</script>
+<script>
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.back_to_login').click(function(){
+    	$('.forgot_pass').hide();
+    	$('.login_box').show();
+    });
+</script>
+<script>
+	let off = document.getElementById("off");
+	let on = document.getElementById("on");
+	let hide_tab = document.getElementById("hide_tab");
+	let radio = document.querySelector(".radio_btn");
+	let manual_tab = document.querySelector(".manual_tab");
+	let auto_tab = document.querySelector(".auto_tab");
+
+	off.addEventListener("click", () => {
+		radio.classList.add("off");
+		manual_tab.classList.add("hide_tab");
+		auto_tab.classList.remove("hide_tab");
+	});
+
+	on.addEventListener("click", () => {
+		radio.classList.remove("off");
+		manual_tab.classList.remove("hide_tab");
+		auto_tab.classList.add("hide_tab");
+	});
+
+
+	let switcher = document.querySelector(".switcher");
+	let switcherLabel = document.querySelector(".switcher label");
+	let switcherLeft = document.querySelector(".switcher .left");
+	let switcherRight = document.querySelector(".switcher .right");
+	let zindex = 2;
+	let t = true;
+</script>
+<script>
+//var aud1 = new Audio("sounds/crashend.mp3");
+var randomFac = ((Math.random() * 3) + 1).toFixed(2);
+//var aud = new Audio("sounds/crashstart.wav");
+
+var hightchart = Highcharts.chart('container', {
+    chart: {
+        type: 'areaspline', //'spline'
+        animation: Highcharts.svg, // don't animate in old IE
+        backgroundColor: 'none',
+        marginRight: 10,
+        events: {
+            load: function () {
+                //aud.play();
+                //set up the updating of the chart each second
+                var series = this.series[0],
+                    shift = series.data.length > 20;
+                var a = 0;
+                var b = 1;
+                var c = 1;
+                var d = 0;
+                var xval = 1;
+                var factor = 1.006;
+                var factor1 = 1.000;
+                //alert(randomFac);
+                $(".x-value").removeClass("d-none");
+                var refreshIntervalId = setInterval(function () {
+                    if (randomFac >= b) {
+                        //console.log(b);
+                        $(".x-value").html(b.toFixed(2) + "x");
+                        var x = a; // current time
+                        var y = c;
+                        series.addPoint([x, y], true, shift);
+                        b = b * factor;
+                        if (d == 0 || d == 1 || d == 2) {
+                            c = b * factor1;
+                            d++;
+                        } else if (d == 3 || d == 4) {
+                            d++;
+                            c = b / factor1;
+                        } else {
+                            d = 0;
+                            c = b / factor1;
+                        }
+                        a += 0.1;
+                        xval += 0.01;
+                    } else {
+                        //aud1.play();
+                        $(".x-value").addClass("d-none");
+                        $(".busted").html("Busted @ " + randomFac + "x");
+                        $(".busted").removeClass("d-none");
+                        clearInterval(refreshIntervalId);
+                    }
+                }, 100);
+            }
+        }
+    },
+    title: {
+        text: ''
+    },
+    xAxis: {
+        type: 'seconds',
+        min: 0,
+        minTickInterval: 2,
+        minRange: 8,
+        allowDecimals: false,
+        lineColor: '#6b78dc',
+        lineWidth: 1,
+        labels: {
+        	style: {
+                color: '#8690db'
+            },
+        }
+    },
+    yAxis: {
+        min: 1,
+        minRange: 1,
+        gridLineDashStyle: 'solid',
+        gridLineWidth: 1,
+        gridLineColor: '#6b78dc',
+        lineColor: '#6b78dc',
+        lineWidth: 1,
+        title: {
+            text: ''
+        },
+        labels: {
+        	style: {
+                color: '#8690db'
+            },
+            formatter: function () {
+                return this.value + "x";
+            }
+        },
+        plotLines: [{
+            value: 0,
+            width: 0,
+            color: '#f6d13c',
+        }]
+    },
+    plotOptions: {
+        series: {
+            fillOpacity: 0.8,
+            enableMouseTracking: false,
+            lineColor: '#f6d13c',
+            lineWidth: 3,
+            marker: {
+                enabled: false
+            }
+        }
+    },
+    legend: {
+        enabled: false
+    },
+    exporting: {
+        enabled: false
+    },
+    tooltip: {
+        enabled: false
+    },
+    credits: {
+        enabled: false
+    },
+    series: [{
+        name: 'Random data',
+        data: [
+            [0.00, 1.00],
+            [0.10, 1.006]
+        ],
+        fillColor: {
+            linearGradient: {
+                x1: 0,
+                y1: 0,
+                x2: 0,
+                y2: 1
+            },
+            stops: [
+                [0, 'rgba(249,186,46,0.63)'],
+                [1, 'rgba(26,36,70,0.63)']
+            ]
+        }
+    }]
+});
+</script>
+
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass( "show" );
+		});     
+	});
+</script>
+<script>
+	
+</script>
+</body>
+</html>

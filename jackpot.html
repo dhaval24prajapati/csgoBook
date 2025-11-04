@@ -1,0 +1,829 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Jackpot Game</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item active jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="chatbar">
+			<div class="chatbar_title">
+				<div class="user_status">
+					<span class="mtrlicuser"></span> 
+					<span class="user_status_note"></span>					
+				</div>
+				<div class="total_users">
+					<span class="active_user">180</span>/<span class="ttl_user">1220</span>
+				</div>
+			</div>
+
+			<div class="charbar_message_list">
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="chatbar_message_box">
+				<input type="text" class="form-control" placeholder="write your message ...">
+				<button class="btn btn-send"><span class="mtrlicsend"></span></button>
+			</div>
+		</div>
+
+		<div class="content-wrapper">
+			<div class="container-fluid">
+				<div class="main_part grad_bg">	
+
+					<div class="row m-btm-res-5">
+						<div class="col-lg-8 mr-auto ml-auto large_fix_width">
+							<div class="jackpot_btn_pot">
+								<div class="row mr-3 ml-3">
+									<div class="col-lg-4 col-md-4 col-sm-4">
+										<div class="btn-select">
+											<input type="radio" name="emotion" id="low_pot" class="input-hidden" />
+											<label for="low_pot">
+												<div class="btn btn-pot btn-block">Low pot</div>
+											</label>
+										</div>
+									</div>
+									<div class="col-lg-4 col-md-4 col-sm-4">
+										<div class="btn-select">
+											<input type="radio" name="emotion" id="medium_pot" class="input-hidden" />
+											<label for="medium_pot">
+												<div class="btn btn-pot btn-block">Medium pot</div>
+											</label>
+										</div>
+									</div>
+									<div class="col-lg-4 col-md-4 col-sm-4">
+										<div class="btn-select">
+											<input type="radio" name="emotion" id="no_limit_pot" class="input-hidden" />
+											<label for="no_limit_pot">
+												<div class="btn btn-pot btn-block">No limit pot</div>
+											</label>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="jackpot_game_section">
+						<div class="jackpot_last_winner_part">
+							<div class="v-middle-jackpot">
+								<div class="jack_last_win_ttl">Last winner</div>
+								<div class="jack_win_user_name">Austin</div>
+
+								<div class="jack_coins">
+									<p>1.000 coins</p>
+									<p>89% winning chance</p>
+								</div>
+							</div>
+						</div>
+						<div class="jackpot_game_wheel">
+							<div class="new-jackpot-sec">
+								<div id="spinner-two" style="transform: rotate(0deg);">
+									<img class="spinnerinner" src="img/jackpot_arrow.png">
+								</div>
+								<div id="canvas-holder">
+						          <canvas id="chart-area" class="graph_animation" style="transform: rotate(0deg);width: 90%;height: 350;"></canvas>
+						        </div>
+
+						        <div class="center_radius">
+						        	<div class="iner_cont_value">
+							        	<div class="game_timer">
+							        		<label>Game starting in</label>
+							        		<div class="timer counter">100</div>
+							        	</div>
+							        	<div class="game_coins">
+							        		<div class="game_chip_icon">
+							        			<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+							        		</div>
+							        		<span>50</span> Coins
+							        	</div>
+							        </div>
+						        </div>
+							</div>	
+						</div>
+						<div class="jackpot_game_history">
+							<div class="v-middle-jackpot">
+								<ul>
+									<li>
+										<div class="jack_user_histy">
+											<div class="jack_profi_img">
+												<img src="img/jackpot_user_8.png">
+											</div>
+											<div class="jack_prof_name">Stephen</div>
+											<div class="jack_points"><span>48</span>coins</div>
+										</div>
+									</li>
+									<li>
+										<div class="jack_user_histy">
+											<div class="jack_profi_img">
+												<img src="img/jackpot_user_7.png">
+											</div>
+											<div class="jack_prof_name">Stella</div>
+											<div class="jack_points"><span>32</span>coins</div>
+										</div>
+									</li>
+									<li>
+										<div class="jack_user_histy">
+											<div class="jack_profi_img">
+												<img src="img/jackpot_user_6.png">
+											</div>
+											<div class="jack_prof_name">Ralph</div>
+											<div class="jack_points"><span>20</span>coins</div>
+										</div>
+									</li>
+									<li>
+										<div class="jack_user_histy">
+											<div class="jack_profi_img">
+												<img src="img/jackpot_user_5.png">
+											</div>
+											<div class="jack_prof_name">Gary</div>
+											<div class="jack_points"><span>28</span>coins</div>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+						
+
+					<div class="row mb-3">
+						<div class="col-lg-10 mr-auto ml-auto large_fix_width">
+							<div class="jackpot_place_bet">
+								<div class="row">
+									<div class="col-lg-3 col-md-3 col-sm-12">
+										<label>Enter bet amount</label>
+									</div>
+									<div class="col-lg-7 col-md-7 col-sm-12">
+										<div class="jackpot_place_btn_btn_input">
+											<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+											<input type="text" class="form-control" placeholder="Amount ...">
+										</div>
+										<div class="jackpot_btn_group">	
+											<button type="button" class="btn btn-blue">Clear</button>
+											<button type="button" class="btn btn-blue">Min</button>
+											<button type="button" class="btn btn-blue">Max</button>
+										</div>
+									</div>
+									<div class="col-lg-2 col-md-2 col-sm-12">
+										<button type="button" class="btn btn-orange-yellow btn-block" id="rotate_inner_graph">Place bet</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="row">						
+						<div class="col-lg-12">
+							<div class="jackpot_history_box">
+								<div class="history_ttl">History</div>
+								<div class="row">
+									<div class="col-lg-3 col-md-6 col-sm-6 mb-2 m-pr-7">
+										<div class="user_history_box_jack">
+											<div class="jackpot_user_box">
+												<div class="jackpot_user_img">
+													<img src="img/chat_user_6.png">
+												</div>
+												<div class="jackpot_user-name">Gary</div>
+											</div>
+											<div class="jackpot_win_history">
+												<ul>
+													<li>
+														<div class="sub_ttal">won</div>
+														<div class="sub_detail">$5.80</div>
+													</li>
+													<li>
+														<div class="sub_ttal">chance</div>
+														<div class="sub_detail">79%</div>
+													</li>
+													<li>
+														<div class="sub_ttal">ticket</div>
+														<div class="sub_detail">6512540</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-3 col-md-6 col-sm-6 mb-2 m-pl-7 m-pr-7">
+										<div class="user_history_box_jack">
+											<div class="jackpot_user_box">
+												<div class="jackpot_user_img">
+													<img src="img/chat_user_6.png">
+												</div>
+												<div class="jackpot_user-name">Gary</div>
+											</div>
+											<div class="jackpot_win_history">
+												<ul>
+													<li>
+														<div class="sub_ttal">won</div>
+														<div class="sub_detail">$5.80</div>
+													</li>
+													<li>
+														<div class="sub_ttal">chance</div>
+														<div class="sub_detail">79%</div>
+													</li>
+													<li>
+														<div class="sub_ttal">ticket</div>
+														<div class="sub_detail">6512540</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-3 col-md-6 col-sm-6 mb-2 m-pl-7 m-pr-7">
+										<div class="user_history_box_jack">
+											<div class="jackpot_user_box">
+												<div class="jackpot_user_img">
+													<img src="img/chat_user_6.png">
+												</div>
+												<div class="jackpot_user-name">Gary</div>
+											</div>
+											<div class="jackpot_win_history">
+												<ul>
+													<li>
+														<div class="sub_ttal">won</div>
+														<div class="sub_detail">$5.80</div>
+													</li>
+													<li>
+														<div class="sub_ttal">chance</div>
+														<div class="sub_detail">79%</div>
+													</li>
+													<li>
+														<div class="sub_ttal">ticket</div>
+														<div class="sub_detail">6512540</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-lg-3 col-md-6 col-sm-6 mb-2 m-pl-7">
+										<div class="user_history_box_jack">
+											<div class="jackpot_user_box">
+												<div class="jackpot_user_img">
+													<img src="img/chat_user_6.png">
+												</div>
+												<div class="jackpot_user-name">Gary</div>
+											</div>
+											<div class="jackpot_win_history">
+												<ul>
+													<li>
+														<div class="sub_ttal">won</div>
+														<div class="sub_detail">$5.80</div>
+													</li>
+													<li>
+														<div class="sub_ttal">chance</div>
+														<div class="sub_detail">79%</div>
+													</li>
+													<li>
+														<div class="sub_ttal">ticket</div>
+														<div class="sub_detail">6512540</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row mt-4">
+						<div class="col-lg-12">
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.<br>
+							Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".chatbar_title").height();
+		var chatmessagebox = $(".chatbar_message_box").innerHeight();
+		var footerheight = $("footer").innerHeight();	
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + footerheight + 84);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 850) {			
+				var totalVal = parseInt(headerheight + footerheight + 80);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + footerheight + 56);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + footerheight + 33);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + footerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}	
+
+		if ($(window).width() < 767) {
+			$('.fixed_table').css({'height':'300px', 'overflow': 'auto'}); 
+		}
+		else {
+		  $('.fixed_table').css('height', 'auto')
+		}	
+	}
+	$(".chat_toggle").click(function(){
+		if (WindowWidth < 991) {
+			if ($('.chatbar').is(':hidden')) {                   
+		       $('.chatbar').show('slide',{direction:'left'},200);
+		      } else {       
+		       $('.chatbar').hide('slide',{direction:'left'},200);
+		     }
+			}else{
+			$('.chatbar').show('slide',{direction:'left'},200);
+			}		  
+	});
+</script>
+<script>
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.back_to_login').click(function(){
+    	$('.forgot_pass').hide();
+    	$('.login_box').show();
+    });
+</script>
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass( "show" );
+		});     
+	});
+</script>
+
+<script src="js/Chart.bundle.min.js"></script>
+<script src="js/chartjs-plugin-labels.min.js"></script>
+<script src="js/jquery.easing.min.js"></script>
+<script src="js/rotate.js"></script>
+<script>
+		$('#rotate_inner_graph').on('click', function(){
+			$('.graph_animation').rotate(3000,{
+				duration: -3000,
+				easing: 'swing'
+			});
+		});
+
+		var chartColors = {
+			red: 'rgb(255, 99, 132)',
+			orange: 'rgb(255, 159, 64)',
+			yellow: 'rgb(255, 205, 86)',
+			green: 'rgb(75, 192, 192)',
+			blue: 'rgb(54, 162, 235)',
+			purple: 'rgb(153, 102, 255)',
+			grey: 'rgb(231,233,237)'
+		};
+
+		var randomScalingFactor = function() {
+			return Math.round(Math.random() * 100);
+		};
+
+		var helpers = Chart.helpers;
+
+		// this option will control the white space between embedded charts when there is more than 1 dataset
+		helpers.extend(Chart.defaults.doughnut, {
+			datasetRadiusBuffer: 0
+		});
+
+		Chart.controllers.doughnut = Chart.controllers.doughnut.extend({
+			update: function(reset) {
+			var me = this;
+			var chart = me.chart,
+			chartArea = chart.chartArea,
+			opts = chart.options,
+			arcOpts = opts.elements.arc,
+			availableWidth = chartArea.right - chartArea.left - arcOpts.borderWidth,
+			availableHeight = chartArea.bottom - chartArea.top - arcOpts.borderWidth,
+			minSize = Math.min(availableWidth, availableHeight),
+			offset = {
+			x: 0,
+			y: 0
+		},
+		meta = me.getMeta(),
+		cutoutPercentage = opts.cutoutPercentage,
+		circumference = opts.circumference;
+
+		// If the chart's circumference isn't a full circle, calculate minSize as a ratio of the width/height of the arc
+		if (circumference < Math.PI * 2.0) {
+			var startAngle = opts.rotation % (Math.PI * 2.0);
+			startAngle += Math.PI * 2.0 * (startAngle >= Math.PI ? -1 : startAngle < -Math.PI ? 1 : 0);
+			var endAngle = startAngle + circumference;
+			var start = {x: Math.cos(startAngle), y: Math.sin(startAngle)};
+			var end = {x: Math.cos(endAngle), y: Math.sin(endAngle)};
+			var contains0 = (startAngle <= 0 && 0 <= endAngle) || (startAngle <= Math.PI * 2.0 && Math.PI * 2.0 <= endAngle);
+			var contains90 = (startAngle <= Math.PI * 0.5 && Math.PI * 0.5 <= endAngle) || (startAngle <= Math.PI * 2.5 && Math.PI * 2.5 <= endAngle);
+			var contains180 = (startAngle <= -Math.PI && -Math.PI <= endAngle) || (startAngle <= Math.PI && Math.PI <= endAngle);
+			var contains270 = (startAngle <= -Math.PI * 0.5 && -Math.PI * 0.5 <= endAngle) || (startAngle <= Math.PI * 1.5 && Math.PI * 1.5 <= endAngle);
+			var cutout = cutoutPercentage / 100.0;
+			var min = {x: contains180 ? -1 : Math.min(start.x * (start.x < 0 ? 1 : cutout), end.x * (end.x < 0 ? 1 : cutout)), y: contains270 ? -1 : Math.min(start.y * (start.y < 0 ? 1 : cutout), end.y * (end.y < 0 ? 1 : cutout))};
+			var max = {x: contains0 ? 1 : Math.max(start.x * (start.x > 0 ? 1 : cutout), end.x * (end.x > 0 ? 1 : cutout)), y: contains90 ? 1 : Math.max(start.y * (start.y > 0 ? 1 : cutout), end.y * (end.y > 0 ? 1 : cutout))};
+			var size = {width: (max.x - min.x) * 0.5, height: (max.y - min.y) * 0.5};
+			minSize = Math.min(availableWidth / size.width, availableHeight / size.height);
+			offset = {x: (max.x + min.x) * -0.5, y: (max.y + min.y) * -0.5};
+		}
+
+		chart.borderWidth = me.getMaxBorderWidth(meta.data);
+		chart.outerRadius = Math.max((minSize - chart.borderWidth) / 2, 0);
+		chart.innerRadius = Math.max(cutoutPercentage ? (chart.outerRadius / 100) * (cutoutPercentage) : 0, 0);
+		chart.radiusLength = ((chart.outerRadius - chart.innerRadius) / chart.getVisibleDatasetCount()) + 25;
+		chart.offsetX = offset.x * chart.outerRadius;
+		chart.offsetY = offset.y * chart.outerRadius;
+
+		meta.total = me.calculateTotal();
+
+		me.outerRadius = chart.outerRadius - (chart.radiusLength * me.getRingIndex(me.index));
+		me.innerRadius = Math.max(me.outerRadius - chart.radiusLength, 0);
+
+		// factor in the radius buffer if the chart has more than 1 dataset
+		if (me.index > 0) {
+			me.outerRadius -= opts.datasetRadiusBuffer;
+			me.innerRadius -= opts.datasetRadiusBuffer;
+		}
+
+			helpers.each(meta.data, function(arc, index) {
+			me.updateElement(arc, index, reset);
+		});
+		},
+		});
+
+
+		var ctx = document.getElementById("chart-area").getContext("2d");
+		var chatData = {
+				labels: ['Austin', 'Stella', 'Stephen', 'Sharon', 'Gary', 'Ralph', 'Stella', 'Stephen'],
+				datasets: [
+				{
+				label: 'My First dataset',
+				data: [60, 50, 60, 60, 30, 40, 40, 50],
+				borderWidth: [0,0,0,0,0,0,0,0],
+				weight: 0.5,
+				borderColor: 'white',
+				backgroundColor: [
+					'#f9ba2e',
+					'#6b79dd',
+					'#515ba6',
+					'#f9ba2e',
+					'#515ba6',
+					'#f9ba2e',
+					'#515ba6',
+					'#6b79dd'
+					]
+				}
+			]};
+
+		/*var img = document.createElement('img'); 
+            img.src =  
+'https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/fe/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg'; 
+img.setAttribute("style", "border-radius: 50%;"); */
+
+            /*document.getElementById('body').appendChild(img);*/
+
+		var myPie = new Chart(ctx, {
+			type: 'doughnut',
+			data: chatData,
+			options: {
+				title: {
+					display: false,
+					text: 'Employee Overview',
+					fontStyle: 'bold',
+					fontSize: 20
+				},
+				legend: {
+					display: false,
+				},
+				responsive: true,
+				maintainAspectRatio: false,
+				plugins: {
+					labels: {
+						render: 'image',		    
+						images: [
+							{ src: 'img/jackpot_user_1.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_2.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_3.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_4.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_5.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_6.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_7.png', width: 32, height: 32},
+							{ src: 'img/jackpot_user_8.png', width: 32, height: 32}
+						]
+					}
+				},
+			datasetRadiusBuffer: 25,
+			cutoutPercentage: 85,
+			responsive: true,	
+			rotation: -0.5 * Math.PI,
+			datasetRadiusBuffer: 25,
+			}
+		});
+		function createChart(ctx,chatData, options) {
+		var myPie =	new Chart(ctx, {
+				type: 'doughnut',
+				data: chatData,
+				options: options
+			});
+		}
+		['doughnut'].forEach(function (ctx) {
+			createChart(ctx,chatData, {
+				responsive: true,
+				maintainAspectRatio: false,
+				legend: {
+				display: false
+				},
+				plugins: {
+				labels: {
+				render: 'image',		    
+				images: [
+					{ src: 'taiwan.png', width: 32, height: 22 },
+					{ src: 'jpan.png', width: 32, height: 22 },
+					{ src: 'usa.png', width: 32, height: 22 }
+					]
+				}
+				}
+			});
+		});
+
+  </script>
+  <script>
+  	$(document).ready(function() {
+	  function counterInit( fValue, lValue ) {
+	    var counter_value = parseInt( $('.counter').text() );
+	    counter_value--;
+	    if( counter_value >= fValue && counter_value <= lValue ) {
+	      $('.counter').text( counter_value );
+	      setTimeout( function() {
+	        counterInit( fValue, lValue );
+	      }, 50 );
+	    } else {
+	      $('.complete').addClass('active');
+	    }
+	  }
+	  counterInit( 0, 100 );
+	});
+  </script>
+
+</body>
+</html>

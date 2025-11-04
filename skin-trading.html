@@ -1,0 +1,644 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Skin Trading</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/dataTables.bootstrap4.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle d-none"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="crash-game.html"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="container-fluid">
+			<div class="main_part">	
+
+				<div class="row">
+					<div class="col-lg-6 mb-3">
+						<div class="steam_inv_box">
+							<div class="row mb-3">
+								<div class="col-lg-12 text-center">
+									<div class="steam_inv_ttl">buy csgo skins into your steam inventory</div>
+								</div>
+							</div>
+
+							<div class="scroll_cont">
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_1.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">M4A1-S | Cyrex</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_2.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AK-47 | Red Line</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_3.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AWP | Worm God</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_4.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Glock-18 | Wasteland Rebel</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_5.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Desert Eagle | Code Red</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_1.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">M4A1-S | Cyrex</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_2.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AK-47 | Red Line</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_3.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AWP | Worm God</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_4.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Glock-18 | Wasteland Rebel</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_5.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Desert Eagle | Code Red</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#buynow">buy now</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-lg-6 mb-3">
+						<div class="steam_inv_box">
+							<div class="row mb-3">
+								<div class="col-lg-12 text-center">
+									<div class="steam_inv_ttl">Sell csgo skins into your steam inventory</div>
+								</div>
+							</div>
+
+							<div class="scroll_cont">
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_1.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">M4A1-S | Cyrex</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_2.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AK-47 | Red Line</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_3.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AWP | Worm God</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_4.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Glock-18 | Wasteland Rebel</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_5.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Desert Eagle | Code Red</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_1.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">M4A1-S | Cyrex</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_2.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AK-47 | Red Line</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_3.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">AWP | Worm God</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_4.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Glock-18 | Wasteland Rebel</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="row mb-3">
+									<div class="col-lg-12">
+										<div class="skin_inner_box">
+											<div class="stem_inv_dtl">
+												<div class="steam_img">
+													<img src="img/steam_img_5.png">
+													<div class="gradiant_shadow"></div>
+												</div>
+												<div class="steam_name">Desert Eagle | Code Red</div>
+												<div class="steam_amount">
+													<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+													1.000
+												</div>
+												<div class="steam_btn">
+													<button class="btn btn-orange-yellow btn-block" data-toggle="modal" data-target="#sellnow">sell</button>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Buy CSGO Skin Modal Start -->
+	<div class="modal fade modal-bg" id="buynow" tabindex="-1" role="dialog" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+	  <div class="modal-dialog modal-dialog-centered" role="document">
+	    <div class="modal-content bg-blue skin_trade_mdl">	
+	    	<div class="modal-header">
+        	<h5 class="modal-title">buy csgo skins</h5>
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span class="mtrlicclose"></span>
+	        </button>
+	      </div>    	
+	      <div class="modal-body">
+	      	<p>Are you sure you want to buy skins for coin 1.000 ?</p>
+	      	<p class="mb-5">Coin <span>1.000</span> will be debited from your account and the CSGO skin name will be added in your steam inventory.</p>
+
+	      	<div class="row mt-4">
+	      		<div class="col-lg-4 mr-auto ml-auto text-center">
+	      			<button type="button" class="btn btn-orange-yellow btn-block mb-3">Buy Now</button>
+	      			<a href="javascript:void(0);" class="yelo_lnk">Cancel</a>
+	      		</div>
+	      	</div>
+		  </div>
+	    </div>
+	  </div>
+	</div>
+	<!-- Buy CSGO Skin Modal End -->
+
+	<!-- Sell CSGO Skin Modal Start -->
+	<div class="modal fade modal-bg" id="sellnow" tabindex="-1" role="dialog" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+	  <div class="modal-dialog modal-dialog-centered" role="document">
+	    <div class="modal-content bg-blue skin_trade_mdl">	
+	    	<div class="modal-header">
+        	<h5 class="modal-title">sell csgo skins</h5>
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span class="mtrlicclose"></span>
+	        </button>
+	      </div>    	
+	      <div class="modal-body">
+	      	<p>Are you sure you want to buy skins for coin 1.000 ?</p>
+	      	<p class="mb-5">Coin <span>1.000</span> will be credit in your wallet and the CSGO skin name will be deducted from your steam inventory.</p>
+
+	      	<div class="row mt-4">
+	      		<div class="col-lg-4 mr-auto ml-auto text-center">
+	      			<button type="button" class="btn btn-orange-yellow btn-block mb-3">Sell</button>
+	      			<a href="javascript:void(0);" class="yelo_lnk">Cancel</a>
+	      		</div>
+	      	</div>
+		  </div>
+	    </div>
+	  </div>
+	</div>
+	<!-- Sell CSGO Skin Modal End -->
+
+	
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.dataTables.min.js"></script>
+<script src="js/dataTables.bootstrap4.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass( "show" )
+		});       
+	});
+</script>
+<script>
+	
+	$('.scroll_cont').slimScroll({
+		height: '560px',
+		color: '#515ba6',
+		alwaysVisible: true,
+		distance: '0px',
+		railOpacity : '1'
+	});
+</script>
+
+</body>
+</html>

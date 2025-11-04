@@ -1,0 +1,1002 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSGOBOOK - Match Betting</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/prettify.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+</head>
+<body>
+	<header class="navbar navbar-expand-lg flex-column flex-md-row fixed-top navbar-dark">
+		<nav>
+		    <a class="navbar-brand" href="index-after-login.html">
+				<img src="img/logo.png">
+		    </a>
+		    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>		    
+
+		    <div class="language_select">
+		    	<select>
+		    		<option>English (EN)</option>
+		    		<option>French</option>
+		    	</select>
+		    </div>
+			<a href="javascript:void(0);" class="chat_toggle"><i class="fa fa-comments"></i></a>		   
+	    	<div class="collapse navbar-collapse" id="navbarCollapse">
+		      <ul class="navbar-nav mr-auto nav_links">
+		        <li class="nav-item home">
+		          <a class="nav-link" href="index-after-login.html"><span class="mtrlichome"></span> <span class="sr-only">(current)</span></a>
+		        </li>
+		        <li class="nav-item crash_link">
+		          <a class="nav-link" href="#"><span class="mtrliccrash"></span> Crash</a>
+		        </li>
+		        <li class="nav-item jackpot_link">
+		           <a class="nav-link" href="jackpot.html"><span class="mtrlicjackpot"></span> Jackpot</a>
+		        </li>
+		        <li class="nav-item active match_betting_link">
+		           <a class="nav-link" href="match-betting.html"><span class="mtrlicmatch-betting"></span> Match Betting</a>
+		        </li>
+		        <li class="nav-item coinflip_link">
+		           <a class="nav-link" href="coinflip.html"><span class="mtrliccoinflip"></span> Coinflip</a>
+		        </li>
+		      </ul>
+
+		      <div class="form-inline mt-2 mt-md-0">
+		      	<ul class="navbar-nav user_links user_link_after_login">
+		      		<li><a class="nav-link chips_val" href="javascript:void(0);"><span class="mtrlicdollar"></span> 1.000</a></li></li>
+		      		<li><a class="nav-link" href="deposit.html">Deposit</a></li>
+		      		<li><a class="nav-link" href="withdraw.html">Withdraw</a></li>
+		      		<li>
+		      			<div class="btn-group">
+						  <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						    <img src="img/user_profile_img.png"> Aidan <span class="mtrlicdown-arrow"></span>
+						  </button>
+						  <div class="dropdown-menu dropdown-menu-right">
+						  	<a href="edit-profile.html" class="dropdown-item">Profile</a>
+						  	<a href="game-history.html" class="dropdown-item">Bet history</a>
+						  	<a href="skin-trading.html" class="dropdown-item">Skin trading</a>
+						  	<a href="index.html" class="dropdown-item">Logout</a>
+						  </div>
+						</div>
+		      		</li>
+		      		<li class="mobile_lang">
+		      			<div class="language_select">
+					    	<select>
+					    		<option>English (EN)</option>
+					    		<option>French</option>
+					    	</select>
+					    </div>
+					</li>
+		      	</ul>
+		      </div>
+		 	</div> 
+		  </nav>
+	</header>
+
+	<section>
+		<div class="chatbar">
+			<div class="chatbar_title">
+				<div class="user_status">
+					<span class="mtrlicuser"></span> 
+					<span class="user_status_note"></span>					
+				</div>
+				<div class="total_users">
+					<span class="active_user">180</span>/<span class="ttl_user">1220</span>
+				</div>
+			</div>
+
+			<div class="charbar_message_list">
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_1.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Austin</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_2.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stephen</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_3.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Stella</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_4.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Sharon</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_5.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Ralph</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+				<div class="chat_user_message">
+					<div class="chat_user_img">
+						<img src="img/chat_user_6.png">
+					</div>
+					<div class="char_user_message">
+						<div class="chat_user_name">Gary</div>
+						<div class="chat_message">Lorem Ipsum is simply dummy text of the printing</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="chatbar_message_box">
+				<input type="text" class="form-control" placeholder="write your message ...">
+				<button class="btn btn-send"><span class="mtrlicsend"></span></button>
+			</div>
+		</div>
+
+		<div class="content-wrapper">
+			<div class="container-fluid">
+				<div class="main_part grad_bg">					
+					<div class="row">
+						<div class="col-lg-8 col-md-8 col-sm-12">
+							<div class="row mb-3">
+								<div class="col-lg-12">
+									<div class="match_box_betting">
+										<div class="row">
+											<div class="col-lg-8 col-md-7 col-sm-6">
+												<div class="game_title">
+													esl anz chapms : online stage season 10 2020
+												</div>
+											</div>
+											<div class="col-lg-4 col-md-5 col-sm-6">
+												<div class="game-type">Upper semifinal 2</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-lg-12">
+												<div class="match_game_users">
+													<div class="match_user">Ground Zero</div>
+													<div class="oppo-vs">vs</div>
+													<div class="match_user"> Chiefs</div>
+												</div>
+											</div>
+										</div>
+
+										<div class="match_batch_play_box">
+											<div class="row">
+												<div class="col-lg-4 col-md-12 col-sm-12 match-box-width">
+													<div class="match_left">
+														<div class="match_btns">
+															<button type="button" class="bet_btn">Live now</button>
+														</div>
+														<div class="match-time">Tue, 8 April 5:50pm</div>
+													</div>
+												</div>
+												<div class="col-lg-8 col-md-12 col-sm-12 match-box-width">
+													<div class="match_right">
+														<div class="row">
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion" id="match_bet_1" class="input-hidden">
+																	<label for="match_bet_1">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_1.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Ground Zero</div>
+																					<div class="user_bet_val">3.51</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+															<div class="col-lg-2 col-md-2 col-sm-2 text-center">
+																<div class="vs_icon">
+																	<img src="img/vs_icon.png">
+																</div>
+															</div>
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion" id="match_bet_2" class="input-hidden">
+																	<label for="match_bet_2">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_2.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Chiefs</div>
+																					<div class="user_bet_val">1.42</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+
+											
+											
+										</div>
+									</div>
+				                </div>
+							</div>	
+
+							<div class="row mb-3">
+								<div class="col-lg-12">
+									<div class="match_box_betting">
+										<div class="row">
+											<div class="col-lg-8 col-md-7 col-sm-6">
+												<div class="game_title">
+													esl anz chapms : online stage season 10 2020
+												</div>
+											</div>
+											<div class="col-lg-4 col-md-5 col-sm-6">
+												<div class="game-type">Upper semifinal 2</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-lg-12">
+												<div class="match_game_users">
+													<div class="match_user">Ground Zero</div>
+													<div class="oppo-vs">vs</div>
+													<div class="match_user"> Chiefs</div>
+												</div>
+											</div>
+										</div>
+
+										<div class="match_batch_play_box">
+											<div class="row">
+												<div class="col-lg-4 col-md-12 col-sm-12 match-box-width">
+													<div class="match_left">
+														<div class="match_btns">
+															<button type="button" class="bet_btn">Betting Open</button>
+														</div>
+														<div class="match-time">Tue, 8 April 5:50pm</div>
+													</div>
+												</div>
+												<div class="col-lg-8 col-md-12 col-sm-12 match-box-width">
+													<div class="match_right">
+														<div class="row">
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_2" id="match_bet_3" class="input-hidden">
+																	<label for="match_bet_3">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_3.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Ground Zero</div>
+																					<div class="user_bet_val">3.51</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+															<div class="col-lg-2 col-md-2 col-sm-2 text-center">
+																<div class="vs_icon">
+																	<img src="img/vs_icon.png">
+																</div>
+															</div>
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_2" id="match_bet_4" class="input-hidden">
+																	<label for="match_bet_4">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_4.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Chiefs</div>
+																					<div class="user_bet_val">1.42</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+				                </div>
+							</div>	
+
+							<div class="row mb-3" id="show_val">
+								<div class="col-lg-12">
+									<div class="match_bet_box">
+										<div class="close_box">
+											<a href="javascript:void(0);">
+												<span class="mtrlicclose"></span>
+											</a>
+										</div>
+										<div class="row">
+											<div class="col-lg-6 col-md-6 col-sm-6">
+												<div class="active_bet_plr">Bet on ground zero</div>
+											</div>
+											<div class="col-lg-6 col-md-6 col-sm-6">
+												<div class="active_bet_ods">Odds : <span>2.74</span></div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-lg-12">
+												<ul>
+													<li>
+														<div class="match_bet_place_btn">
+															<input type="radio" name="emotion" id="one_val" class="input-hidden">
+															<label for="one_val">
+																<div class="btn btn-chip btn-block">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>1.000
+																</div>
+															</label>
+														</div>
+													</li>
+													<li>
+														<div class="match_bet_place_btn">
+															<input type="radio" name="emotion" id="ten_val" class="input-hidden">
+															<label for="ten_val">
+																<div class="btn btn-chip btn-block">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>10.000
+																</div>
+															</label>
+														</div>
+													</li>
+													<li>
+														<div class="match_bet_place_btn">
+															<input type="radio" name="emotion" id="fifty_val" class="input-hidden">
+															<label for="fifty_val">
+																<div class="btn btn-chip btn-block">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>50.000
+																</div>
+															</label>
+														</div>
+													</li>
+													<li>
+														<div class="match_bet_place_btn">
+															<input type="radio" name="emotion" id="hundred_val" class="input-hidden">
+															<label for="hundred_val">
+																<div class="btn btn-chip btn-block">
+																	<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>100.000
+																</div>
+															</label>
+														</div>
+													</li>
+													<li class="input_amount">
+														<div class="match_bet_amount">
+															<span class="mtrliccoin"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span></span>
+															<input type="text" class="form-control" placeholder="Amount ...">
+														</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+										<div class="row mb-2">
+											<div class="col-xl-3 col-lg-4 mr-auto ml-auto">
+												<button class="btn btn-orange-yellow btn-block" type="button">bet now</button>
+											</div>
+										</div>
+									</div>
+				                </div>
+							</div>	
+
+							<div class="row mb-3">
+								<div class="col-lg-12">
+									<div class="match_box_betting">
+										<div class="row">
+											<div class="col-lg-8 col-md-7 col-sm-6">
+												<div class="game_title">
+													esl anz chapms : online stage season 10 2020
+												</div>
+											</div>
+											<div class="col-lg-4 col-md-5 col-sm-6">
+												<div class="game-type">Upper semifinal 2</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-lg-12">
+												<div class="match_game_users">
+													<div class="match_user">Ground Zero</div>
+													<div class="oppo-vs">vs</div>
+													<div class="match_user"> Chiefs</div>
+												</div>
+											</div>
+										</div>
+
+										<div class="match_batch_play_box">
+											<div class="row">
+												<div class="col-lg-4 col-md-12 col-sm-12 match-box-width">
+													<div class="match_left">
+														<div class="match_btns">
+															<button type="button" class="bet_btn">Betting Open</button>
+														</div>
+														<div class="match-time">Tue, 8 April 5:50pm</div>
+													</div>
+												</div>
+												<div class="col-lg-8 col-md-12 col-sm-12 match-box-width">
+													<div class="match_right">
+														<div class="row">
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_3" id="match_bet_5" class="input-hidden">
+																	<label for="match_bet_5">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_3.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Ground Zero</div>
+																					<div class="user_bet_val">3.51</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+															<div class="col-lg-2 col-md-2 col-sm-2 text-center">
+																<div class="vs_icon">
+																	<img src="img/vs_icon.png">
+																</div>
+															</div>
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_3" id="match_bet_6" class="input-hidden">
+																	<label for="match_bet_6">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_4.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Chiefs</div>
+																					<div class="user_bet_val">1.42</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+				                </div>
+							</div>	
+							<div class="row mb-2">
+								<div class="col-lg-12">
+									<div class="match_box_betting">
+										<div class="row">
+											<div class="col-lg-8 col-md-7 col-sm-6">
+												<div class="game_title">
+													esl anz chapms : online stage season 10 2020
+												</div>
+											</div>
+											<div class="col-lg-4 col-md-5 col-sm-6">
+												<div class="game-type">Upper semifinal 2</div>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-lg-12">
+												<div class="match_game_users">
+													<div class="match_user">Ground Zero</div>
+													<div class="oppo-vs">vs</div>
+													<div class="match_user"> Chiefs</div>
+												</div>
+											</div>
+										</div>
+
+										<div class="match_batch_play_box">
+											<div class="row">
+												<div class="col-lg-4 col-md-12 col-sm-12 match-box-width">
+													<div class="match_left">
+														<div class="match_btns">
+															<button type="button" class="bet_btn">Betting Open</button>
+														</div>
+														<div class="match-time">Tue, 8 April 5:50pm</div>
+													</div>
+												</div>
+												<div class="col-lg-8 col-md-12 col-sm-12 match-box-width">
+													<div class="match_right">
+														<div class="row">
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_3" id="match_bet_5" class="input-hidden">
+																	<label for="match_bet_5">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_3.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Ground Zero</div>
+																					<div class="user_bet_val">3.51</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+															<div class="col-lg-2 col-md-2 col-sm-2 text-center">
+																<div class="vs_icon">
+																	<img src="img/vs_icon.png">
+																</div>
+															</div>
+															<div class="col-lg-5 col-md-5 col-sm-5">
+																<div class="opponents">
+																	<input type="radio" name="emotion_3" id="match_bet_6" class="input-hidden">
+																	<label for="match_bet_6">
+																		<div class="btn btn-opponents btn-block">
+																			<div class="user_match_img_txt">
+																				<div class="user_img_match">
+																					<img src="img/match_bet_icon_4.png">
+																				</div>
+																				<div class="user_match_details">
+																					<div class="user_mat_name">Chiefs</div>
+																					<div class="user_bet_val">1.42</div>
+																				</div>
+																			</div>
+																		</div>
+																	</label>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+				                </div>
+							</div>					
+						</div>
+						<div class="col-lg-4 col-md-4 col-sm-12">
+							<div class="pending_box">
+								
+								<div class="pending_bet">Pending bets</div>
+
+								<div class="pending_box_match">
+									<ul>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="row mb-2">
+												<div class="col-lg-9">
+													<div class="match_ply_name">Bet on ground zero</div>
+												</div>
+												<div class="col-lg-3">
+													<div class="match_play_val">2.74</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="bet_amount">
+														Bet amount : <span>1.000</span>
+													</div>
+												</div>
+											</div>
+											<div class="row mb-3">
+												<div class="col-lg-12">
+													<div class="date_time_bet">
+														Tue, 8 April <span class="devider">|</span> 5:50pm
+													</div>
+												</div>
+											</div>
+										</li>
+									</ul>									
+								</div>
+								
+								
+							</div>
+						</div>
+					</div>
+					<div class="row mt-4">
+						<div class="col-lg-12">
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+							<p class="blue_text">Why do we use it?<br>
+							It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
+
+							<p class="blue_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-3 col-md-3 col-sm-12">
+					<div class="footer-logo">
+						<a href="index-after-login.html"><img src="img/logo.png"></a>
+					</div>
+				</div>
+				<div class="col-lg-9 col-md-9 col-sm-12">
+					<ul>
+						<li><a href="terms-condition.html">Terms and Condition</a></li>
+						<li><a href="privacy-policy.html">Privacy Policy</a></li>
+						<li><a href="about-us.html">About Us</a></li>
+						<li><a href="javascript:void(0);">Contact Us</a></li>
+						<li><a href="provably-fair.html">Provably fair</a></li>
+						<li><a href="faq.html">FAQ</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/prettify.js"></script>
+<script src="js/jquery.slimscroll.min.js"></script>
+<script src="http://code.jquery.com/ui/1.10.2/jquery-ui.js"></script>
+
+
+<script>
+	var WindowWidth = 0;
+	var WindowHeight = 0;
+
+	$(document).ready(function () {
+		WindowWidth = $(window).width();
+    	WindowHeight = $(window).height();
+    	ResetView(WindowWidth, WindowHeight);
+	});
+	$(window).resize(function () {
+	    WindowWidth = $(window).width();
+	    WindowHeight = $(window).height();
+	    ResetView(WindowWidth, WindowHeight);
+	});
+
+	function ResetView(WindowWidth, WindowHeight) {	
+		var headerheight = $("header").innerHeight();
+		var chattitle = $(".chatbar_title").height();
+		var chatmessagebox = $(".chatbar_message_box").innerHeight();
+		var footerheight = $("footer").innerHeight();	
+
+		/*console.log(chattitle);
+		console.log(footerheight);*/
+
+		
+		if (WindowWidth > 991) {
+			var totalVal = parseInt(headerheight + chattitle + chatmessagebox + footerheight + 84);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}
+		else if (WindowWidth >767 && WindowWidth < 850) {			
+				var totalVal = parseInt(headerheight + footerheight + 80);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >500 && WindowWidth < 767) {			
+				var totalVal = parseInt(headerheight + footerheight + 56);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else if (WindowWidth >300 &&WindowWidth < 500) {	
+			/*console.log(".........................");*/
+				var totalVal = parseInt(headerheight + footerheight + 33);
+				var c_heigt = WindowHeight - totalVal;
+				$('.charbar_message_list').slimscroll({
+				  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+				  start: 'bottom',
+				});
+			}
+		else{
+			var totalVal = parseInt(headerheight + footerheight + 82);
+			var c_heigt = WindowHeight - totalVal;
+			$('.charbar_message_list').slimscroll({
+			  height: $('.charbar_message_list').css({ 'height': c_heigt + "px" }),
+			  start: 'bottom',
+			});
+		}	
+
+		if ($(window).width() < 767) {
+			$('.fixed_table').css({'height':'300px', 'overflow': 'auto'}); 
+		}
+		else {
+		  $('.fixed_table').css('height', 'auto')
+		}	
+	}
+	$(".chat_toggle").click(function(){
+		if (WindowWidth < 991) {
+			if ($('.chatbar').is(':hidden')) {                   
+		       $('.chatbar').show('slide',{direction:'left'},200);
+		      } else {       
+		       $('.chatbar').hide('slide',{direction:'left'},200);
+		     }
+			}else{
+			$('.chatbar').show('slide',{direction:'left'},200);
+			}		  
+	});
+</script>
+<script>
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.forgot_pass_link').click(function(){
+    	$('.login_box').hide();
+    	$('.forgot_pass').show();
+    });
+    $('.back_to_login').click(function(){
+    	$('.forgot_pass').hide();
+    	$('.login_box').show();
+    });
+</script>
+<script>
+	$(document).ready(function(){
+	    $(".navbar-toggler").click(function(e) {
+	  	e.preventDefault();
+	  		$('.chatbar').hide('slide',{direction:'left'},200);
+		});   
+
+		$(".chat_toggle").click(function(e) {
+	  	e.preventDefault();
+	  		$(".navbar-collapse").removeClass("show");
+		});     
+	});
+</script>
+<script>
+	$(document).ready(function () {
+	    var ckbox = $('#match_bet_3');
+
+	    $('input').on('click',function () {
+	        if (ckbox.is(':checked')) {
+	            $("#show_val").show();
+	        } else {
+	            $("#show_val").hide();
+	        }
+	    });
+	    $(".close_box a").click(function(){
+		  $("#show_val").hide();
+		});
+	});
+</script>
+
+</body>
+</html>
